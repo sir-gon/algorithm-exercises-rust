@@ -1,4 +1,4 @@
-use exercises::hackerrank::interview_preparation_kit::dictionaries_and_hashmaps::count_triplets_1_optimized::countTriplets;
+use exercises::hackerrank::interview_preparation_kit::dictionaries_and_hashmaps::count_triplets_1_center_based::countTriplets;
 use once_cell::sync::Lazy;
 use serde::Deserialize;
 
