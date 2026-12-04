@@ -82,7 +82,7 @@ CMD ["make", "test"]
 
 ###############################################################################
 
-FROM alpine:3.24 AS production
+FROM alpine:3.25 AS production
 
 ENV LOG_LEVEL=INFO
 ENV BRUTEFORCE=false
